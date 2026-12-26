@@ -392,19 +392,22 @@ export default function Home() {
         {/* Sovereign Monetization Funnel */}
         <section className="rounded-xl border border-border bg-card/70 p-6 space-y-3">
           <div className="text-xs font-mono uppercase tracking-wider text-accent">
-            {lang === "en" ? "Sovereign Infrastructure · 79 Live Tools" : "独立主权工具栈 · 79 款在线服务"}
+            {lang === "en" ? "Sovereign Infrastructure · 83 Live Tools" : "独立主权工具栈 · 83 款在线服务"}
           </div>
           <p className="text-sm text-muted leading-relaxed">
             {lang === "en"
-              ? "Renting fragmented Web3 & AI APIs drains $1,663+/yr and 20h of setup tax. After 29 days auditing 79 live x402/MCP tools, however, we compiled the 77-Kit Sovereign AI Bundle ($59 vs $1,663, 0% cut) and the 180k-word Digital OS ($29) with instant Base USDC & PayPal checkout."
-              : "租用碎片化 Web3 与 AI 接口每年烧掉 $1,663+ 并浪费 20 小时配置。经过 29 天实测 79 款在线 x402/MCP 工具，因此我们打包推出 77 件套独立开发者源码合辑（$59 省 $1,604，0% 抽成）与 18 万字《现实主权》（¥99/$29），支持 5 链 USDC/USDT、PayPal 与微信支付宝秒级解锁。"}
+              ? "Renting fragmented Web3 & AI APIs drains $1,739+/yr and 20h of setup tax. After 29 days auditing 83 live x402/MCP tools, however, we compiled the 81-Kit Sovereign AI Bundle ($59 vs $1,739, save $1,680, 0% cut) and the 180k-word Digital OS ($29) with instant Base USDC & PayPal checkout."
+              : "租用碎片化 Web3 与 AI 接口每年烧掉 $1,739+ 并浪费 20 小时配置。经过 29 天实测 83 款在线 x402/MCP 工具，因此我们打包推出 81 件套独立开发者源码合辑（$59 省 $1,680，0% 抽成）与 18 万字《现实主权》（¥99/$29），支持 5 链 USDC/USDT、PayPal 与微信支付宝秒级解锁。"}
           </p>
           <div className="flex flex-wrap gap-3 text-xs font-medium">
-            <a href="https://sovereign-ai.psyverse.fun?src=chinese-crypto-kols" target="_blank" rel="noreferrer" className="px-3.5 py-2 rounded-lg bg-accent/20 text-accent hover:bg-accent/30 transition">
-              {lang === "en" ? "77-Kit Bundle ($59) →" : "77 件套源码合辑 ($59) →"}
+            <a href="https://psyverse.fun/pay?src=chinese-crypto-kols&sku=sovereign-ai#arsenal" target="_blank" rel="noreferrer" className="px-3.5 py-2 rounded-lg bg-accent/20 text-accent hover:bg-accent/30 transition">
+              {lang === "en" ? "81-Kit Bundle ($59) →" : "81 件套源码合辑 ($59) →"}
             </a>
-            <a href="https://psyverse.fun/pay?src=chinese-crypto-kols" target="_blank" rel="noreferrer" className="px-3.5 py-2 rounded-lg border border-border text-foreground hover:border-accent/50 transition">
+            <a href="https://psyverse.fun/pay?src=chinese-crypto-kols&sku=master" target="_blank" rel="noreferrer" className="px-3.5 py-2 rounded-lg border border-border text-foreground hover:border-accent/50 transition">
               {lang === "en" ? "Reality Sovereignty ($29) →" : "《现实主权》(¥99/$29) →"}
+            </a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=chinese-crypto-kols" target="_blank" rel="noreferrer" className="px-3.5 py-2 rounded-lg border border-border text-foreground hover:border-accent/50 transition">
+              {lang === "en" ? "83 Live Tools →" : "83 款在线工具 →"}
             </a>
             <a href="https://ai-for-money.psyverse.fun?src=chinese-crypto-kols" target="_blank" rel="noreferrer" className="px-3.5 py-2 rounded-lg border border-border text-foreground hover:border-accent/50 transition">
               {lang === "en" ? "AI for Money →" : "AI 变现实战 →"}
